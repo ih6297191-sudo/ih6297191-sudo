@@ -1,83 +1,70 @@
-# 👋 Hello, I'm Ismail Siddiquee
-
-## 🎓 About Me
-
-- 🏫 **Student** at [AIUB (American International University-Bangladesh)](https://www.aiub.edu/)
-- 💻 **Department**: Computer Science and Engineering (CSE)
-- 📅 **Year**: 2nd Year Undergraduate
-- 🎯 **Focus**: Problem Solving & Software Development
-
-## 🚀 Skills & Expertise
-
-### Programming Languages
-- **C** - Proficient
-- **C++** - Advanced (DSA Implementation)
-- **Java** - Intermediate
-
-### Core Competencies
-- 🧠 **Data Structures & Algorithms (DSA)** - C++
-- ⚡ **Problem Solving** - Competitive Programming
-- 🔧 **Software Development** - Object-Oriented Programming
-
-## 🏆 What I Do
-
-- 💡 Solve complex algorithmic problems
-- 📚 Continuously learning new technologies
-- 🤝 Collaborate on interesting projects
-- 🎯 Build efficient and scalable solutions
-
-## 📫 Connect With Me
-
-| Platform | Link |
-|----------|------|
-| 📧 **Email** | [25-62976-2@student.aiub.edu](mailto:ih6297191@gmail.com) |
-| 📱 **Phone** | +880 1704946182 |
-| 📘 **Facebook** | [facebook.Ismail Siddiquee](https://facebook.com/@ismailhossain.ismailhossain.754570) |
-| 📸 **Instagram** | [insta.ismailsiddiquee](https://instagram.com/smiles_ssh) |
-| 💼 **LinkedIn** | [linkedin.com/in/your.profile](https://linkedin.com/in/https://www.linkedin.com/in/ismail-siddiquee-93b354407?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
-| 🐙 **GitHub** | [github.com/your.username](https://github.com/ih6297191-sudo) |
-
-## 🛠️ Tools & Technologies
-
-- **IDEs**: Visual Studio Code, Code::Blocks, IntelliJ IDEA
-- **Version Control**: Git, GitHub
-- **Platforms**: LeetCode, Codeforces, HackerRank
-
-## 📊 GitHub Stats
+<!-- Profile README for ih6297191-sudo -->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" width="400"/>
+
+# Ismail Siddiquee
+
+### CSE Undergraduate | Aspiring Software Developer
+
+<p>
+  <a href="https://www.aiub.edu/"><img src="https://img.shields.io/badge/AIUB-CSE-2563EB?style=for-the-badge" alt="AIUB CSE" /></a>
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-0EA5E9?style=for-the-badge" alt="Learning and building" />
+</p>
+
+<p>
+  I’m a Computer Science and Engineering student at AIUB, interested in programming,<br />
+  software development, and turning ideas into practical projects.
+</p>
+
+<p>
+  <a href="https://github.com/ih6297191-sudo"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://instagram.com/smiles_ssh"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:ih6297191@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 </div>
 
-## 🌟 Currently Working On
-
-- 🔭 Improving DSA problem-solving skills
-- 📖 Exploring advanced algorithms
-- 🎯 Building real-world projects
-
-## 💬 Let's Connect
-
-I'm always open to discussing:
-- 🤝 Collaborative projects
-- 💡 Problem-solving challenges
-- 📚 Learning opportunities
-- 🚀 Tech innovations
-
 ---
 
-### 📝 Note
-> Replace the placeholder links above with your actual contact information and social media profiles.
+## About Me
+
+- 🎓 Studying **Computer Science & Engineering** at American International University-Bangladesh (AIUB).
+- 💻 Learning and practicing **C++, Java, and web development**.
+- 🧩 Interested in problem-solving, object-oriented programming, and building useful applications.
+- 🌱 Focused on improving my fundamentals and creating projects as I learn.
+
+## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+## Tools I Use
+
+<p>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## GitHub Overview
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ih6297191-sudo&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Ismail's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ih6297191-sudo&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" width="48%" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ih6297191-sudo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
+</div>
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by Ismail Siddiquee**
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
+*Learning every day. Building step by step. Growing through code.*
 
 </div>
